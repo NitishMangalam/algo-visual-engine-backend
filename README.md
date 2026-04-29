@@ -1,5 +1,9 @@
 # 🚀 AlgoVisualEngine: High-Performance Algorithmic Monitor
 
+**Frontend UI Repository:** [https://github.com/NitishMangalam/algo-visual-engine-frontend](https://github.com/NitishMangalam/algo-visual-engine-frontend)
+
+---
+
 A robust full-stack platform built with **Java 21**, **Spring Boot**, and **Angular 18**. This project visualizes core computer science algorithms while demonstrating industrial-grade system observability using **Docker**, **Prometheus**, and **Grafana**.
 
 ---
